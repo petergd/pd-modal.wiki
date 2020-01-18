@@ -7,13 +7,13 @@ A custom web component that can be used in web applications or websites. It prov
 
 ### Examples
 
-[Single Page Modal Window](https://jsfiddle.net/pdarmis/g36nevx4/6/)
+* [Single Page Modal Window](https://jsfiddle.net/pdarmis/g36nevx4/6/)
 
-[Multi-Page Modal Window](https://jsfiddle.net/pdarmis/g36nevx4/10/)
+* [Multi-Page Modal Window](https://jsfiddle.net/pdarmis/g36nevx4/10/)
 
-[Image Gallery Modal Window](https://jsfiddle.net/pdarmis/g36nevx4/15/)
+* [Image Gallery Modal Window](https://jsfiddle.net/pdarmis/g36nevx4/15/)
 
-[Image Gallery Modal Window - Specific Modal Window Animation (Zoom In/Out) ](https://jsfiddle.net/pdarmis/g36nevx4/17/)
+* [Image Gallery Modal Window - Specific Modal Window Animation (Zoom In/Out) ](https://jsfiddle.net/pdarmis/g36nevx4/17/)
 
 ## Getting Started
 
